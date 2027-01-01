@@ -1,0 +1,97 @@
+:root {
+  --paper: #f7f3ea;
+  --ink: #2b2b26;
+  --matcha: #7a9a5b;
+  --matcha-dark: #55703c;
+  --cream: #fffaf0;
+  --line: #d8cfba;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 15% 10%, rgba(122,154,91,.16), transparent 28rem),
+    repeating-linear-gradient(0deg, transparent, transparent 31px, rgba(43,43,38,.045) 32px),
+    var(--paper);
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  line-height: 1.7;
+}
+a { color: inherit; }
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px clamp(18px, 5vw, 56px);
+  background: rgba(247,243,234,.88); backdrop-filter: blur(10px);
+  border-bottom: 2px dashed var(--line);
+}
+.logo { font-size: 1.35rem; font-weight: 900; text-decoration: none; letter-spacing: -.03em; }
+nav { display: flex; gap: clamp(12px, 3vw, 28px); font-weight: 700; }
+nav a { text-decoration: none; }
+nav a:hover { color: var(--matcha-dark); text-decoration: underline wavy var(--matcha) 2px; text-underline-offset: 5px; }
+main { width: min(1120px, calc(100% - 36px)); margin: 0 auto; }
+.hero {
+  min-height: calc(100vh - 70px);
+  display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(28px, 6vw, 72px);
+  align-items: center; padding: 56px 0 72px;
+}
+.eyebrow { color: var(--matcha-dark); font-weight: 900; margin: 0; }
+h1 { font-size: clamp(3rem, 8vw, 6.4rem); line-height: .98; letter-spacing: -.06em; margin: 14px 0 22px; }
+h2 { font-size: clamp(2rem, 5vw, 3.4rem); letter-spacing: -.045em; margin: 0 0 18px; }
+h3 { margin: 8px 0; }
+.lead { font-size: clamp(1.05rem, 2vw, 1.3rem); }
+.tags { display: flex; flex-wrap: wrap; gap: 9px; margin: 24px 0; }
+.tags span {
+  border: 2px solid var(--ink); border-radius: 999px; padding: 3px 12px;
+  background: var(--cream); font-weight: 800; transform: rotate(-1deg);
+}
+.tags span:nth-child(even) { transform: rotate(1.5deg); background: #e5eed8; }
+.button {
+  display: inline-block; padding: 12px 20px; border: 2px solid var(--ink);
+  border-radius: 14px; background: var(--matcha); color: white;
+  font-weight: 900; text-decoration: none; box-shadow: 4px 4px 0 var(--ink);
+}
+.button:hover { transform: translate(-1px,-1px); box-shadow: 6px 6px 0 var(--ink); }
+figure { margin: 0; }
+.hero-card, .card {
+  background: var(--cream); border: 2px solid var(--ink); border-radius: 18px;
+  padding: 14px; box-shadow: 8px 8px 0 rgba(85,112,60,.35);
+}
+.hero-card img, .card img { width: 100%; display: block; border-radius: 12px; }
+.hero-card figcaption { padding: 12px 4px 2px; font-weight: 800; text-align: center; }
+.tilt-right { transform: rotate(1.6deg); }
+.tilt-left { transform: rotate(-1.6deg); }
+.section { padding: 72px 0; border-top: 2px dashed var(--line); }
+.note {
+  background: var(--cream); border: 2px solid var(--ink); border-radius: 18px;
+  padding: clamp(20px, 4vw, 36px); box-shadow: 6px 6px 0 rgba(85,112,60,.3);
+  transform: rotate(-.4deg);
+}
+.note ul { padding-left: 1.2em; }
+.two-col { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 6vw, 64px); align-items: center; }
+.two-col.reverse { grid-template-columns: 1.1fr .9fr; }
+.small { color: #66665c; font-size: .95rem; }
+.bubble {
+  display: inline-block; background: white; border: 2px solid var(--ink);
+  border-radius: 18px; padding: 10px 16px; font-weight: 800;
+  box-shadow: 4px 4px 0 rgba(85,112,60,.35);
+}
+#shasha-button { border: 0; padding: 0; background: none; cursor: pointer; width: 100%; }
+#shasha-button:hover img { transform: scale(1.015) rotate(-.5deg); }
+#shasha-button img { transition: transform .18s ease; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.work {
+  background: var(--cream); border: 2px dashed var(--matcha-dark);
+  border-radius: 18px; padding: 22px; min-height: 170px;
+}
+.work:nth-child(2) { transform: rotate(1deg); background: #eef4e3; }
+.work:nth-child(3) { transform: rotate(-1deg); }
+.work span { color: var(--matcha-dark); font-weight: 900; }
+footer { text-align: center; padding: 36px 18px 48px; color: #66665c; font-weight: 700; }
+@media (max-width: 760px) {
+  nav { display: none; }
+  .hero, .two-col, .two-col.reverse { grid-template-columns: 1fr; }
+  .hero { min-height: auto; padding-top: 36px; }
+  .grid { grid-template-columns: 1fr; }
+}
