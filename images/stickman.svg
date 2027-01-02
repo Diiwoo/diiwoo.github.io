@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="손을 흔드는 낙서체 졸라맨">
+  <rect width="400" height="400" fill="#edf6fd" />
+  <g stroke="#d4e7f7" stroke-width="2">
+    <line x1="0" y1="60" x2="400" y2="60" />
+    <line x1="0" y1="100" x2="400" y2="100" />
+    <line x1="0" y1="140" x2="400" y2="140" />
+    <line x1="0" y1="180" x2="400" y2="180" />
+    <line x1="0" y1="220" x2="400" y2="220" />
+    <line x1="0" y1="260" x2="400" y2="260" />
+    <line x1="0" y1="300" x2="400" y2="300" />
+    <line x1="0" y1="340" x2="400" y2="340" />
+  </g>
+
+  <ellipse cx="200" cy="348" rx="68" ry="11" fill="#c5dff5" />
+
+  <g fill="none" stroke="#1b2a41" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 200 80 C 228 79, 246 98, 244 124 C 242 150, 223 166, 198 165 C 172 164, 155 147, 157 121 C 159 95, 176 81, 200 80 Z" fill="#f5faff" />
+    <circle cx="186" cy="118" r="4.5" fill="#1b2a41" stroke="none" />
+    <circle cx="214" cy="117" r="4.5" fill="#1b2a41" stroke="none" />
+    <path d="M 189 135 Q 200 146, 213 134" stroke-width="5.5" />
+    <path d="M 199 166 Q 196 215, 198 265" />
+    <path d="M 198 194 Q 168 208, 144 234" />
+    <path d="M 198 194 Q 234 188, 254 166 Q 268 150, 276 126" />
+    <path d="M 198 265 Q 180 302, 162 342" />
+    <path d="M 198 265 Q 218 302, 240 340" />
+  </g>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M 290 116 Q 297 128, 291 140" stroke="#3578be" stroke-width="4.5" />
+    <path d="M 304 120 Q 310 130, 305 140" stroke="#7ab3e6" stroke-width="4" />
+    <path d="M 108 108 L 108 124 M 100 116 L 116 116" stroke="#3578be" stroke-width="4" />
+    <circle cx="296" cy="236" r="4.5" fill="#7ab3e6" />
+    <circle cx="118" cy="276" r="3.5" fill="#7ab3e6" />
+  </g>
+</svg>

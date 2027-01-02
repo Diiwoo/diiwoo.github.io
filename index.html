@@ -10,84 +10,82 @@
 <body>
   <header class="topbar">
     <a class="logo" href="#top">diiwoo <span>🍵</span></a>
-    <nav>
-      <a href="#about">소개</a>
-      <a href="#owner">오너캐</a>
-      <a href="#shasha">샤샤</a>
-      <a href="#works">낙서장</a>
-    </nav>
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="hero-text">
-        <p class="eyebrow">안녕 호호, 여기는</p>
-        <h1>diiwoo의<br />낙서 홈페이지</h1>
-        <p class="lead">녹차색을 좋아하고, 손으로 그리는 것도<br />디지털 드로잉도 흥미롭게 보는 작가입니다.</p>
-        <div class="tags">
-          <span>#낙서체</span><span>#녹차색</span><span>#오너캐</span><span>#자캐</span>
+    <section class="page is-active" data-page="1" aria-label="1페이지">
+      <section class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">안녕 호호, 여기는</p>
+          <h1>diiwoo의<br />낙서 홈페이지</h1>
+          <p class="lead">녹차색을 좋아하고, 손으로 그리는 것도<br />디지털 드로잉도 흥미롭게 보는 작가입니다.</p>
+          <div class="tags">
+            <span>#낙서체</span><span>#녹차색</span><span>#자캐</span>
+          </div>
         </div>
-        <a class="button" href="#owner">오너캐 보러 가기 ↓</a>
-      </div>
-      <figure class="hero-card tilt-right">
-        <img src="images/owner.webp" alt="길게 땋은 머리의 낙서체 오너캐" />
-        <figcaption>윤기촬촬 만화여주 말고, 낙서체로.</figcaption>
-      </figure>
+        <figure class="hero-card tilt-right">
+          <img src="images/stickman.svg" alt="손을 흔드는 낙서체 졸라맨" />
+          <figcaption>어서오세요</figcaption>
+        </figure>
+      </section>
     </section>
 
-    <section id="about" class="section">
-      <h2>소개</h2>
-      <div class="note">
-        <p>저는 <strong>diiwoo</strong>라는 작가입니다.</p>
-        <p>자캐는 만들 수 있는데, 오너캐를 만들려고 하면 자꾸 자캐 쪽으로 전환돼서 한참 고민했어요. 그래서 현실의 조각부터 모으기로 했습니다.</p>
-        <ul>
-          <li>👓 안경을 쓰고 있어요</li>
-          <li>🍵 녹차색을 좋아해요</li>
-          <li>✏️ 낙서체와 평평한 채색을 좋아해요</li>
-          <li>🧶 길게 땋은 머리가 포인트예요</li>
-        </ul>
-      </div>
-    </section>
+    <section class="page" data-page="2" aria-label="2페이지" hidden>
+      <div class="suika-wrap">
+        <div class="suika-stage">
+          <canvas id="suika-canvas" width="360" height="500" aria-label="수박게임 캔버스"></canvas>
+          <div id="suika-gameover" class="suika-overlay" hidden>
+            <p class="eyebrow">GAME OVER</p>
+            <h3>과일이 넘쳤어요!</h3>
+            <p class="suika-final">점수 <strong id="suika-final-score">0</strong></p>
+            <button id="suika-retry" class="button" type="button">다시 하기</button>
+          </div>
+        </div>
 
-    <section id="owner" class="section two-col">
-      <figure class="card tilt-left">
-        <img src="images/owner.webp" alt="녹차색 가디건과 목도리를 한 오너캐" />
-      </figure>
-      <div>
-        <h2>오너캐</h2>
-        <p>이름도 세계관도 능력도 없습니다. 붙이는 순간 자캐가 되니까요.</p>
-        <p>대신 안경, 녹차색 옷, 따뜻한 목도리, 길게 땋은 머리. 딱 “그림 속의 나”로 남는 게 목표입니다.</p>
-        <p class="small">얇은 허리, 긴 손가락, 역삼각형 체형은 그림 유튜버 유시후님에게서 영감을 받은 오마주 포인트.</p>
-      </div>
-    </section>
+        <aside class="suika-panel">
+          <p class="eyebrow">PAGE 02</p>
+          <h2 class="suika-title">수박게임 🍉</h2>
 
-    <section id="shasha" class="section two-col reverse">
-      <div>
-        <h2>샤샤 🦈</h2>
-        <p>맨날 지각하는 녹차색 상어. 안경을 쓰고, 토스트를 들고 뛰어요.</p>
-        <p>샤샤를 눌러보세요. 뭐라고 할지 모릅니다.</p>
-        <p id="shasha-talk" class="bubble">헉헉… 나 왔어! 지각 아니지?</p>
-      </div>
-      <figure class="card tilt-right">
-        <button id="shasha-button" type="button" aria-label="샤샤에게 말 걸기">
-          <img src="images/shasha.webp" alt="지각해서 뛰는 녹차색 상어 샤샤" />
-        </button>
-      </figure>
-    </section>
+          <div class="suika-stats">
+            <div class="suika-box">
+              <span class="suika-label">점수</span>
+              <strong id="suika-score">0</strong>
+            </div>
+            <div class="suika-box">
+              <span class="suika-label">최고 기록</span>
+              <strong id="suika-best">0</strong>
+            </div>
+          </div>
 
-    <section id="works" class="section">
-      <h2>낙서장</h2>
-      <div class="grid">
-        <article class="work"><span>01</span><h3>오너캐 연구</h3><p>자캐로 새지 않게, 현실 조각만 모으는 중.</p></article>
-        <article class="work"><span>02</span><h3>녹차 상어 샤샤</h3><p>3분 드로잉 게임에서 태어난 지각 상어.</p></article>
-        <article class="work"><span>03</span><h3>다음 자캐</h3><p>아직 비어 있음. 씨앗을 던져주세요.</p></article>
+          <div class="suika-next-row">
+            <div class="suika-box suika-next-box">
+              <span class="suika-label">다음 과일</span>
+              <canvas id="suika-next" width="68" height="68" aria-label="다음 과일 미리보기"></canvas>
+            </div>
+            <button id="suika-restart" class="pager-btn suika-restart-btn" type="button">다시 시작</button>
+          </div>
+
+          <div class="suika-box suika-evo">
+            <span class="suika-label">과일 진화 순서</span>
+            <ol id="suika-evo-list" class="suika-evo-list"></ol>
+          </div>
+
+          <p class="suika-help">클릭/터치로 떨어뜨리기 · A/D 이동 · 스페이스/↓ 낙하</p>
+        </aside>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>© <span id="year"></span> diiwoo · 녹차색으로 그렸습니다 🍵</p>
-  </footer>
+  <div class="pager-bar">
+    <nav class="pager" aria-label="페이지 이동">
+      <button id="prev-page" class="pager-btn pager-arrow" type="button" aria-label="이전 페이지">←</button>
+      <button class="pager-btn pager-num is-active" type="button" data-goto="1" aria-current="page">1페이지</button>
+      <button class="pager-btn pager-num" type="button" data-goto="2">2페이지</button>
+      <button id="next-page" class="pager-btn pager-arrow" type="button" aria-label="다음 페이지">→</button>
+    </nav>
+    <p class="pager-hint">키보드 ← → 방향키로도 넘길 수 있어요</p>
+  </div>
+  <script src="suika.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
